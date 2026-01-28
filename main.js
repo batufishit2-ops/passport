@@ -1,3 +1,4 @@
+/* Copied from assets/js/main.js to match Vercel repo structure */
 function waLink(message) {
   var phone = "6285755392526";
   var base = "https://wa.me/" + phone;
